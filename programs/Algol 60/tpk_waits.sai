@@ -1,0 +1,37 @@
+BEGIN
+    COMMENT TPK algorithm in SAIL for WAITS;
+
+    REQUIRE "{}{}" DELIMITERS;
+    COMMENT Size of array to use for TPK;
+    DEFINE N = {11};
+    COMMENT Macro definitions to print a string with CR/LF at the end;
+    DEFINE CRLF={('15 & '12)};
+    DEFINE TYPE(MSG)={OUTSTR(MSG & CRLF)};
+
+    REAL PROCEDURE FN(REAL X);
+    BEGIN
+        RETURN(SQRT(ABS X) + 5*X↑3)
+    END;
+
+    COMMENT Main program;
+    INTEGER J;
+    REAL ARRAY A[1:N];
+    TYPE("Please enter 11 numbers");
+    FOR J ← 1 STEP 1 UNTIL N DO
+    BEGIN
+        STRING REPLY;
+        BOOLEAN BRCHAR;
+        REPLY ← INCHWL;
+        A[J] ← REALSCAN(REPLY, BRCHAR)
+    END;
+    TYPE("Results are");
+    FOR J ← N STEP -1 UNTIL 1 DO
+    BEGIN
+        REAL RESULT;
+        RESULT ← FN(A[J]);
+        IF RESULT > 400.0 THEN
+            TYPE("Too large")
+        ELSE
+            TYPE(CVF(RESULT))
+    END;
+END

@@ -68,6 +68,7 @@ output listings, sorted by operating system. Currently we have:
 * [Dartmouth DTSS](<listings/Dartmouth DTSS>)
 * [Michigan MTS](<listings/Michigan MTS>)
 * [MIT CTSS](<listings/CTSS>)
+* [Stanford WAITS](<listings/Stanford WAITS>)
 
 READMEs in each directory provide cross links between the two
 

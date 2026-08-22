@@ -1,0 +1,88 @@
+.l 1,rel
+JOB 2    Stanford 6.17/K 08-16-74
+Password = 
+Friday  26-JUL-74       1433
+
+
+EXIT
+^C
+.type tpk.sai
+
+BEGIN
+    COMMENT TPK algorithm in SAIL for WAITS;
+
+    REQUIRE "?[?]?[?]" DELIMITERS;
+    COMMENT Size of array to use for TPK;
+    DEFINE N = ?[11?];
+    COMMENT Macro definitions to print a string with CR/LF at the end;
+    DEFINE CRLF=?[('15 & '12)?];
+    DEFINE TYPE(MSG)=?[OUTSTR(MSG & CRLF)?];
+
+    REAL PROCEDURE FN(REAL X);
+    BEGIN
+        RETURN(SQRT(ABS X) + 5*X^3)
+    END;
+ 
+    COMMENT Main program;
+    INTEGER J;
+    REAL ARRAY A[1:N];
+    TYPE("Please enter 11 numbers");
+    FOR J _ 1 STEP 1 UNTIL N DO
+    BEGIN
+        STRING REPLY;
+        BOOLEAN BRCHAR;
+        REPLY _ INCHWL;
+        A[J] _ REALSCAN(REPLY, BRCHAR)
+    END;
+    TYPE("Results are");
+    FOR J _ N STEP -1 UNTIL 1 DO
+    BEGIN
+        REAL RESULT;
+        RESULT _ FN(A[J]);
+        IF RESULT > 400.0 THEN
+            TYPE("Too large")
+        ELSE
+            TYPE(CVF(RESULT))
+    END;
+END
+
+
+
+EXIT
+^C
+.exec tpk
+
+SAIL: TPK    1
+LOADING
+
+LOADER 2K CORE
+EXECUTION
+Please enter 11 numbers
+10
+-1
+1
+2
+3
+4
+4.3
+4.305
+4.303
+4.302
+4.301
+Results are
+ 399.8863000
+Too large
+Too large
+Too large
+ 399.6086400
+ 322.0000000
+ 136.7320500
+ 41.4142140
+ 6.0000000
+-4.0000000
+Too large
+
+End of SAIL execution
+
+^C
+.

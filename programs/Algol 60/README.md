@@ -31,7 +31,12 @@ form followed by specific implementations.
 
 [`tpk_tops_10.alg`](./tpk_tops_10.alg)
 
-* Runs on DEC TOPS-10
+* Runs on [DEC TOPS-10](<../../listings/DEC TOPS-10/>)
 * Uses `WRITE` for string output and `READ`/`PRINT` for number I/O
+
+[`tpk_waits.sai`](./tpk_waits.sai)
+
+* Written in SAIL, the Stanford AI Lab's version of Algol 60.
+* Runs on [Stanford WAITS](<../../listings/Stanford WAITS/>)
 
 All code written by Rupert Lane.

@@ -1,4 +1,6 @@
-# Lisp 1.5
+# Lisp
+
+## Lisp 1.5
 
 An early version of the list processing language Lisp.
 

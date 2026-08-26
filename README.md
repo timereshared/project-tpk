@@ -57,7 +57,7 @@ algorithm sorted by programming language. Currently we have:
 * [Fortran II](<programs/Fortran II>)
 * [Fortran 66](<programs/Fortran 66>)
 * [JOSS, FOCAL and clones](<programs/JOSS, FOCAL and clones>)
-* [Lisp 1.5](<programs/Lisp 1.5>)
+* [Lisp](<programs/Lisp>)
 * [MAD (Michigan Algorithm Decoder)](<programs/MAD>)
 
 Under [`listings`](listings/) you will find compilation runs and

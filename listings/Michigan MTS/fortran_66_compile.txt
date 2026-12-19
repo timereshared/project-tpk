@@ -1,6 +1,6 @@
  # $list tpk.for
 
-        1     C     TPK ALGORITH IN FORTRAN 66
+        1     C     TPK ALGORITHM IN FORTRAN 66
         2           DIMENSION A(11)
         3           FTPK(X) = SQRT(ABS(X)) + 5.0*X**3
         4     C     MAIN PROGRAM

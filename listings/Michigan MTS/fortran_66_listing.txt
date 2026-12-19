@@ -1,6 +1,6 @@
  MICHIGAN TERMINAL SYSTEM FORTRAN G(21.8)              MAIN            03-23-26        16:24:34        PAGE P001
 
-               C     TPK ALGORITH IN FORTRAN 66                                              1.000
+               C     TPK ALGORITHM IN FORTRAN 66                                             1.000
    0001              DIMENSION A(11)                                                         2.000
    0002              FTPK(X) = SQRT(ABS(X)) + 5.0*X**3                                       3.000
                C     MAIN PROGRAM                                                            4.000

@@ -3,7 +3,7 @@
 
 
 
-                TPK ALGORITH IN FORTRAN II                                                           MTR00001
+                TPK ALGORITHM IN FORTRAN II                                                          MTR00001
                  INTERNAL FUNCTION FTPK.(QQ0002)=SQRT.(.ABS.(QQ0002))+5.0*QQ00                   *001MTR00002
                1 02.P.3                                                                          *001MTR00003
                 MAIN PROGRAM                                                                         MTR00004

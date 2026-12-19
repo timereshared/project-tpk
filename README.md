@@ -66,6 +66,7 @@ output listings, sorted by operating system. Currently we have:
 * [Burroughs MCP](<listings/Burroughs MCP>)
 * [DEC TOPS-10](<listings/DEC TOPS-10>)
 * [Dartmouth DTSS](<listings/Dartmouth DTSS>)
+* [IBM TSS/360](<listings/IBM TSS>)
 * [Michigan MTS](<listings/Michigan MTS>)
 * [MIT CTSS](<listings/CTSS>)
 * [Stanford WAITS](<listings/Stanford WAITS>)

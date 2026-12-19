@@ -1,0 +1,158 @@
+0000001
+THE MODULE NAME AND VERSION FOR THIS COMPILATION ARE TPK     ,02/13/27 10:21:58                                         PAGE  001
+0000002
+OPTIONS-PUBLIC CSECT(N),BCD MODE(N),ISD(N),  LISTS-SOURCE(Y),OBJECT(N),CROSS REF(Y),SYMBOL TABLE(N),MEMORY MAP(N),LIST DATA SET(Y)
+0000003
+TPK     ,02/13/27 10:21:58                                                                                              PAGE  002
+0000004
+    100  C     TPK ALGORITHM IN FORTRAN 66
+0000005
+    200        DIMENSION A(11)
+0000006
+    300        FTPK(X) = SQRT(ABS(X)) + 5.0*X**3
+0000007
+    400  C     MAIN PROGRAM
+0000008
+    500        N=11
+0000009
+    600        WRITE(6, 100)
+0000010
+    700   100  FORMAT(24H PLEASE ENTER 11 NUMBERS)
+0000011
+    800        READ(5, 101) A
+0000012
+    900   101  FORMAT(F9.4)
+0000013
+   1000        WRITE(6, 102)
+0000014
+   1100   102  FORMAT(12H RESULTS ARE)
+0000015
+   1200        DO 3 J = 1, N
+0000016
+   1300        K = N - J + 1
+0000017
+   1400        RESULT = FTPK(A(K))
+0000018
+   1500        IF (RESULT .LE. 400) GOTO 2
+0000019
+   1600   1    WRITE(6, 103)
+0000020
+   1700   103  FORMAT(10H TOO LARGE)
+0000021
+   1800        GOTO 3
+0000022
+   1900   2    WRITE(6, 101) RESULT
+0000023
+   2000   3    CONTINUE
+0000024
+   2100        STOP
+0000025
+   2200        END
+0000026
+
+0000027
+       TPK     ,02/13/27 10:21:58                                                                                          PAGE  0
+0000028
+
+0000029
+       TPK             SIZE        904 BYTES
+0000030
+       ENTRY NAME      LOC HEX
+0000031
+       TPK             00000000
+0000032
+       EXTERNAL REFERENCES
+0000033
+       CHCBD1        CHCIA1        CHCIE1        CHCIU1        CHCIW2        SQRT
+0000034
+       TPK#C           SIZE        416 BYTES     02/13/27 10:21:58
+0000035
+       CODE                                        LOC HEX 00000000    SIZE        344 BYTES
+0000036
+       NUMERIC CONSTANTS                           LOC HEX 00000160    SIZE         64 BYTES
+0000037
+
+0000038
+       TPK     ,02/13/27 10:21:58                                                                                          PAGE  0
+0000039
+
+0000040
+       TPK#P           SIZE        488 BYTES     02/13/27 10:21:58
+0000041
+       REGISTER SAVE AREA                          LOC HEX 00000000    SIZE         76 BYTES
+0000042
+       CONVERSION CONSTANTS                        LOC HEX 0000004C    SIZE         36 BYTES
+0000043
+       ADDRESS CONSTANTS                           LOC HEX 00000070    SIZE        100 BYTES
+0000044
+       ALPHAMERICS                                 LOC HEX 00000148    SIZE         76 BYTES
+0000045
+       LOCAL TEMPORARY STORAGE                     LOC HEX 000001D8    SIZE         16 BYTES
+0000046
+       NON-COMMON VARIABLES (TOTAL)                LOC HEX 00000198    SIZE         60 BYTES
+0000047
+
+0000048
+       TPK     ,02/13/27 10:21:58                                                                                          PAGE  0
+0000049
+
+0000050
+       SYMBOL CROSS-REFERENCE LIST
+0000051
+       SYMBOL   DEFINITIONS                                               REFERENCES
+0000052
+       A        800                                                       200  1400  1400
+0000053
+       ABS                                                                300
+0000054
+       CHCBD1                                                             0
+0000055
+       CHCIA1                                                             600  800  1000  1600  1900
+0000056
+       CHCIE1                                                             800  1900
+0000057
+       CHCIU1                                                             800  1900
+0000058
+       CHCIW2                                                             2100
+0000059
+       FTPK     300                                                       1400
+0000060
+       J        1200                                                      1300
+0000061
+       K        1300                                                      1400  1400
+0000062
+       N        500                                                       1200  1300
+0000063
+       RESULT   1400                                                      1500  1900
+0000064
+       SQRT                                                               300
+0000065
+       X                                                                  300  300  300
+0000066
+
+0000067
+       TPK     ,02/13/27 10:21:58                                                                                          PAGE  0
+0000068
+
+0000069
+       LABEL CROSS-REFERENCE LIST
+0000070
+       LABEL    DEF      REFERENCES
+0000071
+       00001    1600
+0000072
+       00002    1900     1500
+0000073
+       00003    2000     1200  1800
+0000074
+       00100    700      600
+0000075
+       00101    900      800  1900
+0000076
+       00102    1100     1000
+0000077
+       00103    1700     1600
+0000078
+TPK     ,02/13/27 10:21:58                                                                                              PAGE  007
+0000079
+COMPILATION COMPLETED

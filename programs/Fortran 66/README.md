@@ -8,6 +8,7 @@ handling and more generic I/O.
 
 * A generic Fortran 66 implementation.
   * Runs on [Michigan MTS](<../../listings/Michigan MTS/>)
+  * Runs on [IBM TSS/360](<../../listings/IBM TSS/>)
 * Uses unit 5 for input and 6 for output which was the convention
   followed by IBM and many other implementations.
 

@@ -8,4 +8,4 @@ on how to use the system.
 
 | Language                          | Compile/Run                          | Listing                              |
 |-----------------------------------|--------------------------------------|--------------------------------------|
-| [Fortran 66](<../../programs/Fortran 66/tpk.for>) | [`fortran_66_compile.txt`](fortran_66_compile.txt) | [`fortran_66_listing.txt`](fortran_66_listing.txt) | 
+| [Fortran 66](<../../programs/Fortran 66/tpk.for>) | [`fortran_66_compilation.txt`](fortran_66_compilation.txt) | [`fortran_66_listing.txt`](fortran_66_listing.txt) | 
